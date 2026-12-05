@@ -55,7 +55,23 @@ site. PriceWatch never asks for access to all sites at once.
 
 ## Screenshots
 
-<!-- Add 1280x800 screenshots to assets/screenshots/ and list them here. -->
+**Your trackers at a glance**: current price, target, change and next check.
+
+![Tracker list](assets/screenshots/1-trackers.png)
+
+**Price history for every product**, here in dark mode.
+
+![Product detail with price chart](assets/screenshots/2-detail-dark.png)
+
+**Adding a product**: right-click the price on the page, then set your target. The currency and number format are detected for you.
+
+![Add price tracker](assets/screenshots/3-add-tracker.png)
+
+**Settings**: language, notification sound, Telegram, Gotify and webhooks.
+
+![Settings](assets/screenshots/4-settings-dark.png)
+
+<sub>Screenshots use sample data.</sub>
 _Coming soon._
 
 ## Notification channels

@@ -54,7 +54,23 @@ ister. PriceWatch hiçbir zaman tüm sitelere tek seferde erişim istemez.
 
 ## Ekran görüntüleri
 
-<!-- 1280x800 ekran görüntülerini assets/screenshots/ klasörüne ekleyip burada listeleyin. -->
+**Tüm takipleriniz tek bakışta**: güncel fiyat, hedef, değişim ve sonraki kontrol.
+
+![Takip listesi](../../assets/screenshots/1-trackers.png)
+
+**Her ürün için fiyat geçmişi**, burada karanlık temada.
+
+![Grafikli ürün detayı](../../assets/screenshots/2-detail-dark.png)
+
+**Ürün ekleme**: sayfadaki fiyata sağ tıklayın, sonra hedef fiyatınızı girin. Para birimi ve sayı biçimi sizin için algılanır.
+
+![Fiyat takibi ekleme](../../assets/screenshots/3-add-tracker.png)
+
+**Ayarlar**: dil, bildirim sesi, Telegram, Gotify ve webhook'lar.
+
+![Ayarlar](../../assets/screenshots/4-settings-dark.png)
+
+<sub>Ekran görüntülerinde örnek veriler kullanılmıştır.</sub>
 _Çok yakında._
 
 ## Bildirim kanalları
