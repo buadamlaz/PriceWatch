@@ -5,8 +5,8 @@
 <h1 align="center">PriceWatch</h1>
 
 <p align="center">
-  <b>Smart price tracking, instant savings.</b><br>
-  Track the price of any product on any online store and get notified the moment it drops.<br>
+  <b>Set your price. We'll watch it.</b><br>
+  Track prices on any online store. Set a target, get notified when it drops.<br>
   No account. No ads. No tracking.
 </p>
 

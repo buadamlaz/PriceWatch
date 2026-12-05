@@ -5,8 +5,8 @@
 <h1 align="center">PriceWatch</h1>
 
 <p align="center">
-  <b>Akıllı fiyat takibi, anında tasarruf.</b><br>
-  Herhangi bir online mağazadaki ürünün fiyatını takip edin, düştüğü an haberiniz olsun.<br>
+  <b>Fiyatını belirle, gerisini biz izleriz.</b><br>
+  Her online mağazada fiyat takibi. Hedefini belirle, düşünce haber al.<br>
   Hesap yok. Reklam yok. İzleme yok.
 </p>
 
