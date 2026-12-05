@@ -1,6 +1,6 @@
 # PriceWatch Privacy Policy
 
-**English** · [Türkçe](docs/tr/PRIVACY.md)
+**English** · [Türkçe](docs/tr/PRIVACY.md) · [Deutsch](docs/de/PRIVACY.md) · [Español](docs/es/PRIVACY.md) · [Français](docs/fr/PRIVACY.md) · [Русский](docs/ru/PRIVACY.md)
 
 _Last updated: 5 December 2026_
 

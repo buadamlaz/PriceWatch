@@ -1,8 +1,10 @@
 # PriceWatch Gizlilik Politikası
 
-[English](../../PRIVACY.md) · **Türkçe**
+[English](../../PRIVACY.md) · **Türkçe** · [Deutsch](../de/PRIVACY.md) · [Español](../es/PRIVACY.md) · [Français](../fr/PRIVACY.md) · [Русский](../ru/PRIVACY.md)
 
 _Son güncelleme: 5 Aralık 2026_
+
+_Esas metin [İngilizce sürümdür](../../PRIVACY.md); bu çeviri bilgilendirme amaçlıdır._
 
 PriceWatch, seçtiğiniz web sayfalarındaki ürün fiyatlarını takip eden bir Chrome eklentisidir. Bu
 politika, eklentinin hangi verileri işlediğini ve bu verilerin nereye gittiğini açıklar.

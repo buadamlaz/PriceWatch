@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <b>English</b> · <a href="docs/tr/README.md">Türkçe</a><br>
+  <b>English</b> · <a href="docs/tr/README.md">Türkçe</a> · <a href="docs/de/README.md">Deutsch</a> · <a href="docs/es/README.md">Español</a> · <a href="docs/fr/README.md">Français</a> · <a href="docs/ru/README.md">Русский</a><br>
   <a href="PRIVACY.md">Privacy Policy</a>
 </p>
 
@@ -57,22 +57,21 @@ site. PriceWatch never asks for access to all sites at once.
 
 **Your trackers at a glance**: current price, target, change and next check.
 
-![Tracker list](assets/screenshots/1-trackers.png)
+![Tracker list](assets/screenshots/en/1-trackers.png)
 
 **Price history for every product**, here in dark mode.
 
-![Product detail with price chart](assets/screenshots/2-detail-dark.png)
+![Product detail with price chart](assets/screenshots/en/2-detail-dark.png)
 
 **Adding a product**: right-click the price on the page, then set your target. The currency and number format are detected for you.
 
-![Add price tracker](assets/screenshots/3-add-tracker.png)
+![Add price tracker](assets/screenshots/en/3-add-tracker.png)
 
 **Settings**: language, notification sound, Telegram, Gotify and webhooks.
 
-![Settings](assets/screenshots/4-settings-dark.png)
+![Settings](assets/screenshots/en/4-settings-dark.png)
 
 <sub>Screenshots use sample data.</sub>
-_Coming soon._
 
 ## Notification channels
 

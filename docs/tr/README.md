@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="../../README.md">English</a> · <b>Türkçe</b><br>
+  <a href="../../README.md">English</a> · <b>Türkçe</b> · <a href="../de/README.md">Deutsch</a> · <a href="../es/README.md">Español</a> · <a href="../fr/README.md">Français</a> · <a href="../ru/README.md">Русский</a><br>
   <a href="PRIVACY.md">Gizlilik Politikası</a>
 </p>
 
@@ -71,7 +71,6 @@ ister. PriceWatch hiçbir zaman tüm sitelere tek seferde erişim istemez.
 ![Ayarlar](../../assets/screenshots/tr/4-settings-dark.png)
 
 <sub>Ekran görüntülerinde örnek veriler kullanılmıştır.</sub>
-_Çok yakında._
 
 ## Bildirim kanalları
 
