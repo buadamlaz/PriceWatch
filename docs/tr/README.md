@@ -56,19 +56,19 @@ ister. PriceWatch hiçbir zaman tüm sitelere tek seferde erişim istemez.
 
 **Tüm takipleriniz tek bakışta**: güncel fiyat, hedef, değişim ve sonraki kontrol.
 
-![Takip listesi](../../assets/screenshots/1-trackers.png)
+![Takip listesi](../../assets/screenshots/tr/1-trackers.png)
 
 **Her ürün için fiyat geçmişi**, burada karanlık temada.
 
-![Grafikli ürün detayı](../../assets/screenshots/2-detail-dark.png)
+![Grafikli ürün detayı](../../assets/screenshots/tr/2-detail-dark.png)
 
 **Ürün ekleme**: sayfadaki fiyata sağ tıklayın, sonra hedef fiyatınızı girin. Para birimi ve sayı biçimi sizin için algılanır.
 
-![Fiyat takibi ekleme](../../assets/screenshots/3-add-tracker.png)
+![Fiyat takibi ekleme](../../assets/screenshots/tr/3-add-tracker.png)
 
 **Ayarlar**: dil, bildirim sesi, Telegram, Gotify ve webhook'lar.
 
-![Ayarlar](../../assets/screenshots/4-settings-dark.png)
+![Ayarlar](../../assets/screenshots/tr/4-settings-dark.png)
 
 <sub>Ekran görüntülerinde örnek veriler kullanılmıştır.</sub>
 _Çok yakında._
