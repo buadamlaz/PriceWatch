@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://chromewebstore.google.com/detail/pricewatch/neabiodpgpebbbjllfcecgjhenglaemb"><img src="https://img.shields.io/badge/Zu%20Chrome%20hinzuf%C3%BCgen-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Zu Chrome hinzufügen" height="40"></a>
+  <a href="https://chromewebstore.google.com/detail/pricewatch/neabiodpgpebbbjllfcecgjhenglaemb"><img src="../../assets/badges/chrome-web-store-de.png" width="238" alt="Verfügbar im Chrome Web Store"></a>
 </p>
 
 ## Was ist PriceWatch?

@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://chromewebstore.google.com/detail/pricewatch/neabiodpgpebbbjllfcecgjhenglaemb"><img src="https://img.shields.io/badge/Chrome%27a%20ekle-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome'a ekle" height="40"></a>
+  <a href="https://chromewebstore.google.com/detail/pricewatch/neabiodpgpebbbjllfcecgjhenglaemb"><img src="../../assets/badges/chrome-web-store-tr.png" width="272" alt="Chrome Web Mağazası'nda"></a>
 </p>
 
 ## PriceWatch nedir?
