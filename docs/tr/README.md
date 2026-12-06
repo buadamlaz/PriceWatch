@@ -15,8 +15,9 @@
   <a href="PRIVACY.md">Gizlilik Politikası</a>
 </p>
 
-<!-- Eklenti yayına girince gerçek mağaza linkiyle değiştirin. -->
-<p align="center"><i>Chrome Web Store: çok yakında</i></p>
+<p align="center">
+  <a href="https://chromewebstore.google.com/detail/pricewatch/neabiodpgpebbbjllfcecgjhenglaemb"><img src="https://img.shields.io/badge/Chrome%27a%20ekle-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome'a ekle" height="40"></a>
+</p>
 
 ## PriceWatch nedir?
 

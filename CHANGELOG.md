@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 — first release
+## 1.0.0 — 2026-12-06, first release
 
 - Track the price of any product on any online store: right-click the price and pick it.
 - Automatic handling of prices split into several parts (for example Amazon's whole and decimal parts).

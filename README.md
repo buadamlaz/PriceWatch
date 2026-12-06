@@ -15,8 +15,9 @@
   <a href="PRIVACY.md">Privacy Policy</a>
 </p>
 
-<!-- Replace with the real listing link once the extension is live. -->
-<p align="center"><i>Chrome Web Store: coming soon</i></p>
+<p align="center">
+  <a href="https://chromewebstore.google.com/detail/pricewatch/neabiodpgpebbbjllfcecgjhenglaemb"><img src="https://img.shields.io/badge/Add%20to%20Chrome-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Add to Chrome" height="40"></a>
+</p>
 
 ## What is PriceWatch?
 

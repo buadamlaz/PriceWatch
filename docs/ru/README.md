@@ -15,8 +15,9 @@
   <a href="PRIVACY.md">Политика конфиденциальности</a>
 </p>
 
-<!-- Заменить настоящей ссылкой на магазин после публикации расширения. -->
-<p align="center"><i>Chrome Web Store: скоро</i></p>
+<p align="center">
+  <a href="https://chromewebstore.google.com/detail/pricewatch/neabiodpgpebbbjllfcecgjhenglaemb"><img src="https://img.shields.io/badge/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%82%D1%8C%20%D0%B2%20Chrome-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Установить в Chrome" height="40"></a>
+</p>
 
 ## Что такое PriceWatch?
 
