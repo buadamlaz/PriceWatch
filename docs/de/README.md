@@ -43,8 +43,8 @@ auf den Preis, PriceWatch merkt sich, wo er steht.
 - 🗂️ **Kategorien.** Produkte in Kategorien und Unterkategorien ordnen; alles durchsuchen.
 - 🔒 **Datenschutz von Anfang an.** Kein Konto, keine Analyse, kein eigener Server. Deine Liste
   bleibt in deinem Browser.
-- 🌓 **Hell oder dunkel.** Folgt standardmäßig deinem Browser; jederzeit mit dem Sonne/Mond-Schalter
-  umschaltbar.
+- 🌓 **Hell, dunkel oder automatisch.** Automatisch folgt deinem Browser; hell oder dunkel jederzeit
+  in der Seitenleiste wählbar.
 - 🌍 **6 Sprachen.** English, Türkçe, Deutsch, Español, Français, Русский.
 
 ## So funktioniert es

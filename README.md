@@ -41,7 +41,7 @@ remembers where it is.
 - 🗂️ **Categories.** Group products into categories and sub-categories; search across everything.
 - 🔒 **Private by design.** No account, no analytics, no server of our own. Your list stays in
   your browser.
-- 🌓 **Light or dark.** Follows your browser by default; switch any time with the sun/moon toggle.
+- 🌓 **Light, dark or auto.** Auto follows your browser; pick light or dark any time in the sidebar.
 - 🌍 **6 languages.** English, Türkçe, Deutsch, Español, Français, Русский.
 
 ## How it works

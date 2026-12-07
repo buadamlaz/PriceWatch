@@ -46,8 +46,8 @@ charge : vous désignez le prix, PriceWatch retient où il se trouve.
 - 🗂️ **Catégories.** Classez vos produits en catégories et sous-catégories ; recherchez partout.
 - 🔒 **Confidentialité par conception.** Pas de compte, pas de statistiques, pas de serveur à nous.
   Votre liste reste dans votre navigateur.
-- 🌓 **Clair ou sombre.** Suit votre navigateur par défaut ; changez à tout moment avec
-  l'interrupteur soleil/lune.
+- 🌓 **Clair, sombre ou automatique.** Le mode automatique suit votre navigateur ; choisissez clair
+  ou sombre à tout moment dans la barre latérale.
 - 🌍 **6 langues.** English, Türkçe, Deutsch, Español, Français, Русский.
 
 ## Comment ça marche

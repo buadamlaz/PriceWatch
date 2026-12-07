@@ -40,7 +40,7 @@ nerede olduğunu hatırlar.
 - 📈 **Fiyat geçmişi.** Her kontrolün grafiği ve bir öncekine göre yüzde değişim.
 - 🗂️ **Kategoriler.** Ürünleri kategori ve alt kategorilere ayırın, hepsinde arama yapın.
 - 🔒 **Gizlilik odaklı.** Hesap yok, analitik yok, kendi sunucumuz yok. Listeniz tarayıcınızda kalır.
-- 🌓 **Aydınlık veya karanlık.** Varsayılan olarak tarayıcınıza uyar; güneş/ay anahtarıyla istediğiniz an değiştirin.
+- 🌓 **Aydınlık, karanlık veya otomatik.** Otomatik, tarayıcınıza uyar; kenar çubuğundan istediğiniz an aydınlık ya da karanlığı seçin.
 - 🌍 **6 dil.** English, Türkçe, Deutsch, Español, Français, Русский.
 
 ## Nasıl çalışır?

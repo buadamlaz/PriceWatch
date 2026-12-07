@@ -43,8 +43,8 @@ precio y PriceWatch recuerda dónde está.
 - 🗂️ **Categorías.** Agrupa productos en categorías y subcategorías; busca en todo.
 - 🔒 **Privacidad desde el diseño.** Sin cuenta, sin analíticas, sin servidor propio. Tu lista se
   queda en tu navegador.
-- 🌓 **Claro u oscuro.** Sigue a tu navegador por defecto; cámbialo cuando quieras con el
-  interruptor de sol y luna.
+- 🌓 **Claro, oscuro o automático.** El modo automático sigue a tu navegador; elige claro u oscuro
+  cuando quieras en la barra lateral.
 - 🌍 **6 idiomas.** English, Türkçe, Deutsch, Español, Français, Русский.
 
 ## Cómo funciona
