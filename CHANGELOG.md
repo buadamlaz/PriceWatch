@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.1.0 — 2026-12-08
+
+### Added
+- **Drag and drop categories** in the sidebar: drop on a category to make it a subcategory,
+  on its top or bottom edge to reorder, or on **All** to move it back to the top level.
+
+### Fixed
+- A category created from the add form ("+ New category…") now appears in the sidebar right away.
+- The sidebar no longer shifts by a pixel while the page scrolls.
+
+### Changed
+- The list heading is now **Watchlist**.
+- Settings moved to a gear button at the bottom of the sidebar, next to the theme picker.
+
 ## 1.0.1 — 2026-12-07
 
 ### Fixed
