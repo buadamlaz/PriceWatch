@@ -31,24 +31,16 @@ charge : vous désignez le prix, PriceWatch retient où il se trouve.
 
 ## Points forts
 
-- 🎯 **Fonctionne sur toute boutique en ligne.** Clic droit sur le prix, sélection, c'est fait. Les
-  prix découpés (comme `100` + `,84` en parties séparées) sont reconnus automatiquement.
-- ⚡ **Deux modes d'analyse.** Un mode rapide pour les pages ordinaires et un chargement complet de
-  la page pour les boutiques qui affichent le prix avec JavaScript. La détection automatique choisit
-  le bon.
-- ⏱️ **Votre rythme.** Vérification toutes les quelques minutes ou toutes les quelques heures, par
-  produit.
-- 🔔 **Des alertes à votre façon.** Un compteur rouge sur l'icône de la barre d'outils pour chaque
-  baisse que vous n'avez pas encore vue, plus notification du navigateur, son (9 au choix), votre
-  propre bot Telegram, Gotify ou un webhook (Discord, Slack et autres).
-- 📈 **Historique des prix.** Un graphique de chaque vérification et la variation en pourcentage
-  depuis la précédente.
-- 🗂️ **Catégories.** Classez vos produits en catégories et sous-catégories ; recherchez partout.
-- 🔒 **Confidentialité par conception.** Pas de compte, pas de statistiques, pas de serveur à nous.
-  Votre liste reste dans votre navigateur.
-- 🌓 **Clair, sombre ou automatique.** Le mode automatique suit votre navigateur ; choisissez clair
-  ou sombre à tout moment dans la barre latérale.
-- 🌍 **6 langues.** English, Türkçe, Deutsch, Español, Français, Русский.
+- 🎯 **Fonctionne sur toutes les boutiques en ligne.** Clic droit sur un prix, sélectionnez-le, c'est tout. Les prix découpés (comme `100` et `,84` séparés) sont reconnus automatiquement.
+- 📋 **Une liste qui montre ce qui a changé.** Cartes de synthèse (suivis, en baisse sur 24 h, à surveiller), filtres, tri et un mini graphique des prix sur chaque ligne.
+- 🧺 **Plusieurs à la fois.** Sélectionnez des produits pour les mettre en pause, les vérifier, les déplacer ou les supprimer ensemble, ou glissez un produit sur une catégorie.
+- 📈 **Une page par produit.** Prix actuel, le plus bas et le plus haut, un graphique sur 7 jours, 30 jours ou tout, et un conseil d'achat.
+- 💰 **Un objectif en un clic.** Le prix lu sur la page s'affiche en grand ; un clic place l'alerte 5, 10, 15 ou 20 % en dessous.
+- ⏱️ **Votre rythme.** Toutes les 15 minutes, toutes les quelques heures, une fois par jour ou à votre intervalle, par produit. Modes rapide et page complète, choisis pour vous.
+- 🔔 **Des notifications à votre goût.** Compteur rouge sur l'icône, notification du navigateur, son (12 au choix), votre bot Telegram, Gotify ou un webhook (Discord, Slack et autres).
+- 💾 **Sauvegarde et restauration.** Tous les suivis, l'historique, les catégories et les paramètres dans un fichier JSON. Au chargement, remplacez ou fusionnez.
+- 🔒 **Confidentiel par conception.** Pas de compte, pas d'analyse, pas de serveur à nous. Votre liste reste dans votre navigateur.
+- 🌓 **Clair, sombre ou automatique.** 🌍 **6 langues :** English, Türkçe, Deutsch, Español, Français, Русский.
 
 ## Comment ça marche
 
@@ -63,22 +55,57 @@ PriceWatch à lire ce site. PriceWatch ne demande jamais l'accès à tous les si
 
 ## Captures d'écran
 
-**Tous vos suivis en un coup d'œil** : prix actuel, cible, variation et prochaine vérification.
+**Liste de suivi** : prix, dernière variation et mini graphique de chaque produit ; filtrez, triez, sélectionnez-en plusieurs.
 
-![Liste des suivis](../../assets/screenshots/fr/1-trackers.png)
+<table>
+  <tr>
+    <th width="50%">Clair</th>
+    <th width="50%">Sombre</th>
+  </tr>
+  <tr>
+    <td><img src="../../assets/screenshots/fr/1-trackers.png" alt="Liste de suivi (Clair)"></td>
+    <td><img src="../../assets/screenshots/fr/1-trackers-dark.png" alt="Liste de suivi (Sombre)"></td>
+  </tr>
+</table>
 
-**L'historique des prix de chaque produit**, ici en mode sombre.
+**Page produit** : graphique des prix, prix le plus bas et le plus haut, réglages et conseil d'achat.
 
-![Détail du produit avec graphique des prix](../../assets/screenshots/fr/2-detail-dark.png)
+<table>
+  <tr>
+    <th width="50%">Clair</th>
+    <th width="50%">Sombre</th>
+  </tr>
+  <tr>
+    <td><img src="../../assets/screenshots/fr/2-detail.png" alt="Page produit (Clair)"></td>
+    <td><img src="../../assets/screenshots/fr/2-detail-dark.png" alt="Page produit (Sombre)"></td>
+  </tr>
+</table>
 
-**Ajouter un produit** : clic droit sur le prix de la page, puis fixez votre objectif. La devise et
-le format des nombres sont détectés pour vous.
+**Ajout d'un produit** : prix lu, objectifs rapides, fréquence et notifications sur un seul écran.
 
-![Ajouter un suivi de prix](../../assets/screenshots/fr/3-add-tracker.png)
+<table>
+  <tr>
+    <th width="50%">Clair</th>
+    <th width="50%">Sombre</th>
+  </tr>
+  <tr>
+    <td><img src="../../assets/screenshots/fr/3-add-tracker.png" alt="Ajouter un suivi (Clair)"></td>
+    <td><img src="../../assets/screenshots/fr/3-add-tracker-dark.png" alt="Ajouter un suivi (Sombre)"></td>
+  </tr>
+</table>
 
-**Paramètres** : langue, son de notification, Telegram, Gotify et webhooks.
+**Paramètres** : langue, son, canaux par défaut, sauvegarde et restauration, Telegram, Gotify et webhooks.
 
-![Paramètres](../../assets/screenshots/fr/4-settings-dark.png)
+<table>
+  <tr>
+    <th width="50%">Clair</th>
+    <th width="50%">Sombre</th>
+  </tr>
+  <tr>
+    <td><img src="../../assets/screenshots/fr/4-settings.png" alt="Paramètres (Clair)"></td>
+    <td><img src="../../assets/screenshots/fr/4-settings-dark.png" alt="Paramètres (Sombre)"></td>
+  </tr>
+</table>
 
 <sub>Les captures utilisent des données d'exemple.</sub>
 
@@ -87,7 +114,7 @@ le format des nombres sont détectés pour vous.
 | Canal | Ce qu'il vous faut |
 |---|---|
 | Notification du navigateur | Rien |
-| Son | Rien (choisissez l'un des 9 sons dans les Paramètres) |
+| Son | Rien (choisissez l'un des 12 sons dans les Paramètres) |
 | Compteur de la barre d'outils | Rien. Toujours actif : compte les baisses non vues et se remet à zéro à l'ouverture de PriceWatch |
 | Telegram | Votre propre jeton de bot et ID de discussion (via @BotFather) |
 | Gotify | L'URL de votre serveur Gotify et un jeton d'application |

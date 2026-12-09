@@ -30,19 +30,16 @@ remembers where it is.
 
 ## Highlights
 
-- 🎯 **Works on any online store.** Right-click a price, pick it, done. Split prices
-  (like `100` + `,84` in separate parts) are recognised automatically.
-- ⚡ **Two scan modes.** A fast mode for ordinary pages and a full page load for shops that build
-  their prices with JavaScript. Auto-detect picks the right one for you.
-- ⏱️ **Your schedule.** Check every few minutes or every few hours, per product.
-- 🔔 **Notifications your way.** A red counter on the toolbar icon for every drop you have not seen yet, plus browser notification, sound (9 to choose from),
-  your own Telegram bot, Gotify, or a webhook (Discord, Slack and others).
-- 📈 **Price history.** A chart of every check, plus the percentage change since the last one.
-- 🗂️ **Categories.** Group products into categories and sub-categories; search across everything.
-- 🔒 **Private by design.** No account, no analytics, no server of our own. Your list stays in
-  your browser.
-- 🌓 **Light, dark or auto.** Auto follows your browser; pick light or dark any time in the sidebar.
-- 🌍 **6 languages.** English, Türkçe, Deutsch, Español, Français, Русский.
+- 🎯 **Works on any online store.** Right-click a price, pick it, done. Split prices (like `100` + `,84` in separate parts) are recognised automatically.
+- 📋 **A watchlist that shows what changed.** Summary cards (tracked, dropped in the last 24 hours, needs attention), filters, sorting and a mini price chart on every row.
+- 🧺 **Work on many at once.** Select products to pause, check, move or delete them together, or drag a product onto a category.
+- 📈 **A page for every product.** Current, lowest and highest price, a chart for 7 days, 30 days or all time, and a buying tip.
+- 💰 **Set a target in one click.** The price read from the page is shown large; one click sets your alert 5, 10, 15 or 20 % below it.
+- ⏱️ **Your schedule.** Every 15 minutes, every few hours, once a day or your own interval, per product. A fast and a full page scan mode, picked for you.
+- 🔔 **Notifications your way.** A red counter on the toolbar icon, browser notification, sound (12 to choose from), your own Telegram bot, Gotify, or a webhook (Discord, Slack and others).
+- 💾 **Backup and restore.** All trackers, price history, categories and settings in one JSON file. Replace or merge when you load it back.
+- 🔒 **Private by design.** No account, no analytics, no server of our own. Your list stays in your browser.
+- 🌓 **Light, dark or auto.** 🌍 **6 languages:** English, Türkçe, Deutsch, Español, Français, Русский.
 
 ## How it works
 
@@ -56,21 +53,57 @@ site. PriceWatch never asks for access to all sites at once.
 
 ## Screenshots
 
-**Your trackers at a glance**: current price, target, change and next check.
+**Watchlist**: every product's price, its latest change and a mini chart; filter, sort, select several at once.
 
-![Tracker list](assets/screenshots/en/1-trackers.png)
+<table>
+  <tr>
+    <th width="50%">Light</th>
+    <th width="50%">Dark</th>
+  </tr>
+  <tr>
+    <td><img src="assets/screenshots/en/1-trackers.png" alt="Watchlist (Light)"></td>
+    <td><img src="assets/screenshots/en/1-trackers-dark.png" alt="Watchlist (Dark)"></td>
+  </tr>
+</table>
 
-**Price history for every product**, here in dark mode.
+**Product page**: price chart, lowest and highest price, tracking settings and a buying tip.
 
-![Product detail with price chart](assets/screenshots/en/2-detail-dark.png)
+<table>
+  <tr>
+    <th width="50%">Light</th>
+    <th width="50%">Dark</th>
+  </tr>
+  <tr>
+    <td><img src="assets/screenshots/en/2-detail.png" alt="Product page (Light)"></td>
+    <td><img src="assets/screenshots/en/2-detail-dark.png" alt="Product page (Dark)"></td>
+  </tr>
+</table>
 
-**Adding a product**: right-click the price on the page, then set your target. The currency and number format are detected for you.
+**Adding a product**: the price read from the page, quick targets, check frequency and notifications on one screen.
 
-![Add price tracker](assets/screenshots/en/3-add-tracker.png)
+<table>
+  <tr>
+    <th width="50%">Light</th>
+    <th width="50%">Dark</th>
+  </tr>
+  <tr>
+    <td><img src="assets/screenshots/en/3-add-tracker.png" alt="Add a price tracker (Light)"></td>
+    <td><img src="assets/screenshots/en/3-add-tracker-dark.png" alt="Add a price tracker (Dark)"></td>
+  </tr>
+</table>
 
-**Settings**: language, notification sound, Telegram, Gotify and webhooks.
+**Settings**: language, sound, default channels, backup and restore, Telegram, Gotify and webhooks.
 
-![Settings](assets/screenshots/en/4-settings-dark.png)
+<table>
+  <tr>
+    <th width="50%">Light</th>
+    <th width="50%">Dark</th>
+  </tr>
+  <tr>
+    <td><img src="assets/screenshots/en/4-settings.png" alt="Settings (Light)"></td>
+    <td><img src="assets/screenshots/en/4-settings-dark.png" alt="Settings (Dark)"></td>
+  </tr>
+</table>
 
 <sub>Screenshots use sample data.</sub>
 
@@ -79,7 +112,7 @@ site. PriceWatch never asks for access to all sites at once.
 | Channel | What you need |
 |---|---|
 | Browser notification | Nothing |
-| Sound | Nothing (pick one of 9 sounds in Settings) |
+| Sound | Nothing (pick one of 12 sounds in Settings) |
 | Toolbar counter | Nothing. Always on: counts the drops you have not seen and resets when you open PriceWatch |
 | Telegram | Your own bot token and chat ID (from @BotFather) |
 | Gotify | Your Gotify server URL and an application token |

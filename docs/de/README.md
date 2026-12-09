@@ -31,21 +31,16 @@ auf den Preis, PriceWatch merkt sich, wo er steht.
 
 ## Highlights
 
-- 🎯 **Funktioniert in jedem Onlineshop.** Rechtsklick auf den Preis, auswählen, fertig.
-  Aufgeteilte Preise (z. B. `100` + `,84` in getrennten Teilen) werden automatisch erkannt.
-- ⚡ **Zwei Scan-Modi.** Ein schneller Modus für normale Seiten und ein vollständiger Seitenaufbau
-  für Shops, die ihre Preise per JavaScript anzeigen. Die automatische Erkennung wählt den passenden.
-- ⏱️ **Dein Zeitplan.** Prüfung alle paar Minuten oder alle paar Stunden, pro Produkt.
-- 🔔 **Benachrichtigungen nach Wunsch.** Ein roter Zähler am Symbol in der Symbolleiste für jede
-  Preissenkung, die du noch nicht gesehen hast, dazu Browser-Benachrichtigung, Ton (9 zur Auswahl),
-  dein eigener Telegram-Bot, Gotify oder ein Webhook (Discord, Slack und andere).
-- 📈 **Preisverlauf.** Ein Diagramm aller Prüfungen und die prozentuale Veränderung seit der letzten.
-- 🗂️ **Kategorien.** Produkte in Kategorien und Unterkategorien ordnen; alles durchsuchen.
-- 🔒 **Datenschutz von Anfang an.** Kein Konto, keine Analyse, kein eigener Server. Deine Liste
-  bleibt in deinem Browser.
-- 🌓 **Hell, dunkel oder automatisch.** Automatisch folgt deinem Browser; hell oder dunkel jederzeit
-  in der Seitenleiste wählbar.
-- 🌍 **6 Sprachen.** English, Türkçe, Deutsch, Español, Français, Русский.
+- 🎯 **Funktioniert in jedem Online-Shop.** Rechtsklick auf einen Preis, auswählen, fertig. Geteilte Preise (wie `100` und `,84` in getrennten Teilen) werden automatisch erkannt.
+- 📋 **Eine Beobachtungsliste, die zeigt, was sich geändert hat.** Übersichtskarten (beobachtet, in 24 Stunden gefallen, braucht Aufmerksamkeit), Filter, Sortierung und ein Mini-Preisdiagramm in jeder Zeile.
+- 🧺 **Viele auf einmal.** Produkte auswählen und gemeinsam pausieren, prüfen, verschieben oder löschen – oder ein Produkt auf eine Kategorie ziehen.
+- 📈 **Eine Seite für jedes Produkt.** Aktueller, niedrigster und höchster Preis, ein Diagramm für 7 Tage, 30 Tage oder alles und ein Kauftipp.
+- 💰 **Ziel mit einem Klick.** Der von der Seite gelesene Preis wird groß angezeigt; ein Klick setzt den Alarm 5, 10, 15 oder 20 % darunter.
+- ⏱️ **Dein Zeitplan.** Alle 15 Minuten, alle paar Stunden, einmal täglich oder eigenes Intervall, pro Produkt. Schneller und vollständiger Seitenmodus, automatisch gewählt.
+- 🔔 **Benachrichtigungen nach Wunsch.** Roter Zähler am Symbol, Browser-Benachrichtigung, Ton (12 zur Auswahl), eigener Telegram-Bot, Gotify oder Webhook (Discord, Slack und andere).
+- 💾 **Sichern und wiederherstellen.** Alle Tracker, Preisverläufe, Kategorien und Einstellungen in einer JSON-Datei. Beim Laden ersetzen oder zusammenführen.
+- 🔒 **Datenschutz von Anfang an.** Kein Konto, keine Analyse, kein eigener Server. Deine Liste bleibt in deinem Browser.
+- 🌓 **Hell, dunkel oder automatisch.** 🌍 **6 Sprachen:** English, Türkçe, Deutsch, Español, Français, Русский.
 
 ## So funktioniert es
 
@@ -59,22 +54,57 @@ diese Website lesen darf. PriceWatch fragt nie nach Zugriff auf alle Websites au
 
 ## Screenshots
 
-**Alle Tracker auf einen Blick**: aktueller Preis, Ziel, Veränderung und nächste Prüfung.
+**Beobachtungsliste**: Preis, letzte Änderung und Mini-Diagramm jedes Produkts; filtern, sortieren, mehrere auswählen.
 
-![Tracker-Liste](../../assets/screenshots/de/1-trackers.png)
+<table>
+  <tr>
+    <th width="50%">Hell</th>
+    <th width="50%">Dunkel</th>
+  </tr>
+  <tr>
+    <td><img src="../../assets/screenshots/de/1-trackers.png" alt="Beobachtungsliste (Hell)"></td>
+    <td><img src="../../assets/screenshots/de/1-trackers-dark.png" alt="Beobachtungsliste (Dunkel)"></td>
+  </tr>
+</table>
 
-**Preisverlauf für jedes Produkt**, hier im dunklen Design.
+**Produktseite**: Preisdiagramm, niedrigster und höchster Preis, Einstellungen und Kauftipp.
 
-![Produktdetails mit Preisdiagramm](../../assets/screenshots/de/2-detail-dark.png)
+<table>
+  <tr>
+    <th width="50%">Hell</th>
+    <th width="50%">Dunkel</th>
+  </tr>
+  <tr>
+    <td><img src="../../assets/screenshots/de/2-detail.png" alt="Produktseite (Hell)"></td>
+    <td><img src="../../assets/screenshots/de/2-detail-dark.png" alt="Produktseite (Dunkel)"></td>
+  </tr>
+</table>
 
-**Produkt hinzufügen**: Rechtsklick auf den Preis auf der Seite, dann das Ziel festlegen. Währung
-und Zahlenformat werden für dich erkannt.
+**Produkt hinzufügen**: gelesener Preis, schnelle Ziele, Prüfintervall und Benachrichtigungen auf einem Bildschirm.
 
-![Preis-Tracker hinzufügen](../../assets/screenshots/de/3-add-tracker.png)
+<table>
+  <tr>
+    <th width="50%">Hell</th>
+    <th width="50%">Dunkel</th>
+  </tr>
+  <tr>
+    <td><img src="../../assets/screenshots/de/3-add-tracker.png" alt="Preis-Tracker hinzufügen (Hell)"></td>
+    <td><img src="../../assets/screenshots/de/3-add-tracker-dark.png" alt="Preis-Tracker hinzufügen (Dunkel)"></td>
+  </tr>
+</table>
 
-**Einstellungen**: Sprache, Benachrichtigungston, Telegram, Gotify und Webhooks.
+**Einstellungen**: Sprache, Ton, Standardkanäle, Sichern und Wiederherstellen, Telegram, Gotify und Webhooks.
 
-![Einstellungen](../../assets/screenshots/de/4-settings-dark.png)
+<table>
+  <tr>
+    <th width="50%">Hell</th>
+    <th width="50%">Dunkel</th>
+  </tr>
+  <tr>
+    <td><img src="../../assets/screenshots/de/4-settings.png" alt="Einstellungen (Hell)"></td>
+    <td><img src="../../assets/screenshots/de/4-settings-dark.png" alt="Einstellungen (Dunkel)"></td>
+  </tr>
+</table>
 
 <sub>Die Screenshots zeigen Beispieldaten.</sub>
 
@@ -83,7 +113,7 @@ und Zahlenformat werden für dich erkannt.
 | Kanal | Was du brauchst |
 |---|---|
 | Browser-Benachrichtigung | Nichts |
-| Ton | Nichts (einen von 9 Tönen in den Einstellungen wählen) |
+| Ton | Nichts (einen von 12 Tönen in den Einstellungen wählen) |
 | Zähler in der Symbolleiste | Nichts. Immer aktiv: zählt die ungesehenen Preissenkungen und wird beim Öffnen von PriceWatch zurückgesetzt |
 | Telegram | Eigenes Bot-Token und Chat-ID (über @BotFather) |
 | Gotify | URL deines Gotify-Servers und ein Anwendungs-Token |

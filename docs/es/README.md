@@ -31,21 +31,16 @@ precio y PriceWatch recuerda dónde está.
 
 ## Lo más destacado
 
-- 🎯 **Funciona en cualquier tienda online.** Clic derecho en el precio, lo eliges y listo. Los
-  precios divididos (como `100` + `,84` en partes separadas) se reconocen automáticamente.
-- ⚡ **Dos modos de escaneo.** Un modo rápido para páginas normales y una carga completa de la
-  página para tiendas que muestran el precio con JavaScript. La detección automática elige el adecuado.
-- ⏱️ **Tu horario.** Comprobaciones cada pocos minutos o cada pocas horas, por producto.
-- 🔔 **Avisos a tu manera.** Un contador rojo en el icono de la barra de herramientas por cada
-  bajada que aún no has visto, además de notificación del navegador, sonido (9 para elegir), tu
-  propio bot de Telegram, Gotify o un webhook (Discord, Slack y otros).
-- 📈 **Historial de precios.** Un gráfico con cada comprobación y la variación porcentual desde la anterior.
-- 🗂️ **Categorías.** Agrupa productos en categorías y subcategorías; busca en todo.
-- 🔒 **Privacidad desde el diseño.** Sin cuenta, sin analíticas, sin servidor propio. Tu lista se
-  queda en tu navegador.
-- 🌓 **Claro, oscuro o automático.** El modo automático sigue a tu navegador; elige claro u oscuro
-  cuando quieras en la barra lateral.
-- 🌍 **6 idiomas.** English, Türkçe, Deutsch, Español, Français, Русский.
+- 🎯 **Funciona en cualquier tienda online.** Clic derecho en un precio, elígelo y listo. Los precios divididos (como `100` y `,84` por separado) se reconocen solos.
+- 📋 **Una lista que muestra qué ha cambiado.** Tarjetas de resumen (en seguimiento, bajadas en 24 horas, requieren atención), filtros, orden y un mini gráfico de precios en cada fila.
+- 🧺 **Varios a la vez.** Selecciona productos para pausarlos, comprobarlos, moverlos o eliminarlos juntos, o arrastra un producto a una categoría.
+- 📈 **Una página para cada producto.** Precio actual, mínimo y máximo, gráfico de 7 días, 30 días o todo, y un consejo de compra.
+- 💰 **Objetivo en un clic.** El precio leído de la página se muestra grande; un clic fija el aviso un 5, 10, 15 o 20 % por debajo.
+- ⏱️ **Tu horario.** Cada 15 minutos, cada pocas horas, una vez al día o el intervalo que quieras, por producto. Modo rápido y de página completa, elegido por ti.
+- 🔔 **Avisos a tu manera.** Contador rojo en el icono, notificación del navegador, sonido (12 para elegir), tu propio bot de Telegram, Gotify o un webhook (Discord, Slack y otros).
+- 💾 **Copia de seguridad y restauración.** Todos los seguimientos, historial, categorías y ajustes en un archivo JSON. Al cargarlo, reemplaza o combina.
+- 🔒 **Privado por diseño.** Sin cuenta, sin analíticas, sin servidor propio. Tu lista se queda en tu navegador.
+- 🌓 **Claro, oscuro o automático.** 🌍 **6 idiomas:** English, Türkçe, Deutsch, Español, Français, Русский.
 
 ## Cómo funciona
 
@@ -59,22 +54,57 @@ PriceWatch lea ese sitio. PriceWatch nunca pide acceso a todos los sitios a la v
 
 ## Capturas de pantalla
 
-**Todos tus seguimientos de un vistazo**: precio actual, objetivo, variación y próxima comprobación.
+**Lista de seguimiento**: precio, último cambio y mini gráfico de cada producto; filtra, ordena y selecciona varios.
 
-![Lista de seguimientos](../../assets/screenshots/es/1-trackers.png)
+<table>
+  <tr>
+    <th width="50%">Claro</th>
+    <th width="50%">Oscuro</th>
+  </tr>
+  <tr>
+    <td><img src="../../assets/screenshots/es/1-trackers.png" alt="Lista de seguimiento (Claro)"></td>
+    <td><img src="../../assets/screenshots/es/1-trackers-dark.png" alt="Lista de seguimiento (Oscuro)"></td>
+  </tr>
+</table>
 
-**Historial de precios de cada producto**, aquí en modo oscuro.
+**Página del producto**: gráfico de precios, mínimo y máximo, ajustes y consejo de compra.
 
-![Detalle del producto con gráfico de precios](../../assets/screenshots/es/2-detail-dark.png)
+<table>
+  <tr>
+    <th width="50%">Claro</th>
+    <th width="50%">Oscuro</th>
+  </tr>
+  <tr>
+    <td><img src="../../assets/screenshots/es/2-detail.png" alt="Página del producto (Claro)"></td>
+    <td><img src="../../assets/screenshots/es/2-detail-dark.png" alt="Página del producto (Oscuro)"></td>
+  </tr>
+</table>
 
-**Añadir un producto**: haz clic derecho en el precio de la página y fija tu objetivo. La moneda y
-el formato numérico se detectan por ti.
+**Añadir un producto**: el precio leído, objetivos rápidos, frecuencia y avisos en una sola pantalla.
 
-![Añadir seguimiento de precio](../../assets/screenshots/es/3-add-tracker.png)
+<table>
+  <tr>
+    <th width="50%">Claro</th>
+    <th width="50%">Oscuro</th>
+  </tr>
+  <tr>
+    <td><img src="../../assets/screenshots/es/3-add-tracker.png" alt="Añadir seguimiento (Claro)"></td>
+    <td><img src="../../assets/screenshots/es/3-add-tracker-dark.png" alt="Añadir seguimiento (Oscuro)"></td>
+  </tr>
+</table>
 
-**Ajustes**: idioma, sonido de notificación, Telegram, Gotify y webhooks.
+**Ajustes**: idioma, sonido, canales predeterminados, copia de seguridad, Telegram, Gotify y webhooks.
 
-![Ajustes](../../assets/screenshots/es/4-settings-dark.png)
+<table>
+  <tr>
+    <th width="50%">Claro</th>
+    <th width="50%">Oscuro</th>
+  </tr>
+  <tr>
+    <td><img src="../../assets/screenshots/es/4-settings.png" alt="Ajustes (Claro)"></td>
+    <td><img src="../../assets/screenshots/es/4-settings-dark.png" alt="Ajustes (Oscuro)"></td>
+  </tr>
+</table>
 
 <sub>Las capturas usan datos de ejemplo.</sub>
 
@@ -83,7 +113,7 @@ el formato numérico se detectan por ti.
 | Canal | Qué necesitas |
 |---|---|
 | Notificación del navegador | Nada |
-| Sonido | Nada (elige uno de los 9 sonidos en Ajustes) |
+| Sonido | Nada (elige uno de los 12 sonidos en Ajustes) |
 | Contador de la barra de herramientas | Nada. Siempre activo: cuenta las bajadas que no has visto y se reinicia al abrir PriceWatch |
 | Telegram | Tu propio token de bot y ID de chat (de @BotFather) |
 | Gotify | La URL de tu servidor Gotify y un token de aplicación |

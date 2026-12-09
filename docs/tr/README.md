@@ -30,18 +30,16 @@ nerede olduğunu hatırlar.
 
 ## Öne çıkanlar
 
-- 🎯 **Her online mağazada çalışır.** Fiyata sağ tıklayın, seçin, bitti. Parçalara bölünmüş
-  fiyatlar (`100` ve `,84` ayrı ayrı gibi) otomatik tanınır.
-- ⚡ **İki tarama modu.** Sıradan sayfalar için hızlı mod, fiyatı JavaScript ile oluşturan mağazalar
-  için tam sayfa yükleme. Otomatik algılama doğru olanı seçer.
-- ⏱️ **Kendi takviminiz.** Her ürün için birkaç dakikada ya da birkaç saatte bir kontrol.
-- 🔔 **İstediğiniz gibi bildirim.** Görmediğiniz her indirim için araç çubuğu ikonunda kırmızı sayaç; ayrıca tarayıcı bildirimi, ses (9 seçenek), kendi
-  Telegram botunuz, Gotify veya webhook (Discord, Slack ve diğerleri).
-- 📈 **Fiyat geçmişi.** Her kontrolün grafiği ve bir öncekine göre yüzde değişim.
-- 🗂️ **Kategoriler.** Ürünleri kategori ve alt kategorilere ayırın, hepsinde arama yapın.
+- 🎯 **Her online mağazada çalışır.** Fiyata sağ tıklayın, seçin, bitti. Parçalara bölünmüş fiyatlar (`100` ve `,84` ayrı ayrı gibi) otomatik tanınır.
+- 📋 **Neyin değiştiğini gösteren izleme listesi.** Özet kartlar (takip edilen, son 24 saatte düşen, dikkat gereken), filtreler, sıralama ve her satırda küçük bir fiyat grafiği.
+- 🧺 **Toplu işlem.** Ürünleri seçip birlikte duraklatın, kontrol edin, taşıyın veya silin; ya da bir ürünü kategorinin üzerine sürükleyin.
+- 📈 **Her ürüne bir sayfa.** Güncel, en düşük ve en yüksek fiyat; 7 gün, 30 gün veya tüm zamanlar için grafik ve satın alma ipucu.
+- 💰 **Tek tıkla hedef.** Sayfadan okunan fiyat büyük gösterilir; tek tıkla alarmı %5, %10, %15 veya %20 altına kurun.
+- ⏱️ **Kendi takviminiz.** Her ürün için 15 dakikada, birkaç saatte, günde bir ya da istediğiniz aralıkta kontrol. Hızlı ve tam sayfa tarama modu, sizin için seçilir.
+- 🔔 **İstediğiniz gibi bildirim.** Araç çubuğu ikonunda kırmızı sayaç, tarayıcı bildirimi, ses (12 seçenek), kendi Telegram botunuz, Gotify veya webhook (Discord, Slack ve diğerleri).
+- 💾 **Yedekle ve geri yükle.** Tüm takipler, fiyat geçmişi, kategoriler ve ayarlar tek bir JSON dosyasında. Geri yüklerken yerine koyun ya da birleştirin.
 - 🔒 **Gizlilik odaklı.** Hesap yok, analitik yok, kendi sunucumuz yok. Listeniz tarayıcınızda kalır.
-- 🌓 **Aydınlık, karanlık veya otomatik.** Otomatik, tarayıcınıza uyar; kenar çubuğundan istediğiniz an aydınlık ya da karanlığı seçin.
-- 🌍 **6 dil.** English, Türkçe, Deutsch, Español, Français, Русский.
+- 🌓 **Aydınlık, karanlık veya otomatik.** 🌍 **6 dil:** English, Türkçe, Deutsch, Español, Français, Русский.
 
 ## Nasıl çalışır?
 
@@ -55,21 +53,57 @@ ister. PriceWatch hiçbir zaman tüm sitelere tek seferde erişim istemez.
 
 ## Ekran görüntüleri
 
-**Tüm takipleriniz tek bakışta**: güncel fiyat, hedef, değişim ve sonraki kontrol.
+**İzleme listesi**: her ürünün fiyatı, son değişimi ve küçük grafiği; filtreleyin, sıralayın, birden çoğunu seçin.
 
-![Takip listesi](../../assets/screenshots/tr/1-trackers.png)
+<table>
+  <tr>
+    <th width="50%">Aydınlık</th>
+    <th width="50%">Karanlık</th>
+  </tr>
+  <tr>
+    <td><img src="../../assets/screenshots/tr/1-trackers.png" alt="İzleme listesi (Aydınlık)"></td>
+    <td><img src="../../assets/screenshots/tr/1-trackers-dark.png" alt="İzleme listesi (Karanlık)"></td>
+  </tr>
+</table>
 
-**Her ürün için fiyat geçmişi**, burada karanlık temada.
+**Ürün sayfası**: fiyat grafiği, en düşük ve en yüksek fiyat, takip ayarları ve satın alma ipucu.
 
-![Grafikli ürün detayı](../../assets/screenshots/tr/2-detail-dark.png)
+<table>
+  <tr>
+    <th width="50%">Aydınlık</th>
+    <th width="50%">Karanlık</th>
+  </tr>
+  <tr>
+    <td><img src="../../assets/screenshots/tr/2-detail.png" alt="Ürün sayfası (Aydınlık)"></td>
+    <td><img src="../../assets/screenshots/tr/2-detail-dark.png" alt="Ürün sayfası (Karanlık)"></td>
+  </tr>
+</table>
 
-**Ürün ekleme**: sayfadaki fiyata sağ tıklayın, sonra hedef fiyatınızı girin. Para birimi ve sayı biçimi sizin için algılanır.
+**Ürün ekleme**: sayfadan okunan fiyat, hızlı hedefler, kontrol sıklığı ve bildirimler tek ekranda.
 
-![Fiyat takibi ekleme](../../assets/screenshots/tr/3-add-tracker.png)
+<table>
+  <tr>
+    <th width="50%">Aydınlık</th>
+    <th width="50%">Karanlık</th>
+  </tr>
+  <tr>
+    <td><img src="../../assets/screenshots/tr/3-add-tracker.png" alt="Fiyat takibi ekleme (Aydınlık)"></td>
+    <td><img src="../../assets/screenshots/tr/3-add-tracker-dark.png" alt="Fiyat takibi ekleme (Karanlık)"></td>
+  </tr>
+</table>
 
-**Ayarlar**: dil, bildirim sesi, Telegram, Gotify ve webhook'lar.
+**Ayarlar**: dil, ses, varsayılan kanallar, yedekleme ve geri yükleme, Telegram, Gotify ve webhook'lar.
 
-![Ayarlar](../../assets/screenshots/tr/4-settings-dark.png)
+<table>
+  <tr>
+    <th width="50%">Aydınlık</th>
+    <th width="50%">Karanlık</th>
+  </tr>
+  <tr>
+    <td><img src="../../assets/screenshots/tr/4-settings.png" alt="Ayarlar (Aydınlık)"></td>
+    <td><img src="../../assets/screenshots/tr/4-settings-dark.png" alt="Ayarlar (Karanlık)"></td>
+  </tr>
+</table>
 
 <sub>Ekran görüntülerinde örnek veriler kullanılmıştır.</sub>
 
@@ -78,7 +112,7 @@ ister. PriceWatch hiçbir zaman tüm sitelere tek seferde erişim istemez.
 | Kanal | Gerekenler |
 |---|---|
 | Tarayıcı bildirimi | Hiçbir şey |
-| Ses | Hiçbir şey (Ayarlar'dan 9 sesten birini seçin) |
+| Ses | Hiçbir şey (Ayarlar'dan 12 sesten birini seçin) |
 | Araç çubuğu sayacı | Hiçbir şey. Her zaman açık: görmediğiniz indirimleri sayar, PriceWatch'ı açınca sıfırlanır |
 | Telegram | Kendi bot token'ınız ve sohbet kimliğiniz (@BotFather'dan) |
 | Gotify | Gotify sunucu adresiniz ve bir uygulama token'ı |
